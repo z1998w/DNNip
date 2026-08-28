@@ -1,21 +1,4 @@
-# -*- coding: utf-8 -*-
-"""
-Created on Sat Sep 27 09:34:20 2025
 
-@author: zhuqi
-"""
-
-# -*- coding: utf-8 -*-
-"""
-Created on Mon May 12 09:20:00 2025
-
-@author: zhuqi
-
-MODIFIED: Implemented a warm-start strategy with custom steps.
-VERSION 2: Applied best practices - increased discretization points (N=101),
-           implemented gentle initialization, increased epochs, and added
-           memory management.
-"""
 
 from __future__ import annotations
 
